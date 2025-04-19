@@ -1,4 +1,4 @@
-# Getting Started: Paper Spigot Plugin Development & Java Basics
+# Getting Started
 
 Welcome to the GitHub Wiki page for learning the basics of Paper Spigot plugin development and foundational Java programming. This page provides curated links and resources to help you get started, whether you're new to Java, Minecraft plugin development, or both.
 
@@ -47,7 +47,7 @@ Once you're comfortable with Java, explore these resources to start developing p
 - **Learning Path:**  
   1. Complete a basic Java tutorial  
   2. Set up your development environment (JDK + IDE)  
-  3. Follow the PaperMC guide to create your first plugin
+  3. Follow the PaperMC guide to create features
 
 ---
 
