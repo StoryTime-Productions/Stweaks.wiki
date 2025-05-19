@@ -1,3 +1,16 @@
+# Table of Contents
+
+| Module Name       | Description                                                                                  |
+|-------------------|----------------------------------------------------------------------------------------------|
+| [**Stimer**](#stimer)           | Tracks playtime and provides tangible "time storing" features.                              |
+| [**ST-Pets**](#st-pets)         | Adds pets with feeding mechanics and a reward system.                                       |
+| [**ST-Quests**](#st-quests)     | Provides a questing system with deadlines, optional required players, item/stat requirements, and rewards. |
+| [**Stracker**](#stracker)       | Biome tracking and navigation system.                                                       |
+| [**ST-Cosmetics**](#st-cosmetics) | Adds various cosmetics with associated crafting recipes.                                    |
+| [**Vanilla Tweaks**](#vanilla-tweaks) | Hermitcraft-developed datapacks, resource packs, and crafting tweaks used on the server.    |
+| [**Voodoo-Packs**](#voodoo-packs)  | Datapacks developed by [VoodooBeard](https://www.youtube.com/user/voodoobeard). |
+| [**Spigot Plugins**](#spigot-plugins) | Plugins developed by the Spigot community used in the server. |
+
 # Stimer
 This module of the plugin adds functionality adding gameplay time restrictions and management, promoting more social play and task planning.
 
