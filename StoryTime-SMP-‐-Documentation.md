@@ -20,6 +20,8 @@ Side-mechanics include being able to store digital "chunks" of 5-minutes to late
 
 Another side-mechanic includes being able to extract your time into 5-minute tickets, which can be used to trade for tangible items with other players, for safe-keeping in physical storage, or even to gamble (which we have an established casino in our own server!).
 
+The third side-mechanic is the timer multiplier, a multiplier that comprises of three contextual elements. The multiplier is used to slow-down the 1 hour timer through it either being the weekend and/or players physically playing together within a configured radius of blocks. This mechanic is implemented to promote more social-gameplay, to provide more time during the weekends and for players to work together and not be too spread out during their adventures.
+
 More information about this module can be accessed using the `/status` command.
 
 [⬆ Back to Top](#table-of-contents)
