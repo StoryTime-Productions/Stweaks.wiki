@@ -1,15 +1,3 @@
-# Table of Contents
-
-| Module Name       | Description                                                                                  |
-|-------------------|----------------------------------------------------------------------------------------------|
-| [**Stimer**](#stimer)           | Tracks playtime and provides tangible "time storing" features.                              |
-| [**ST-Pets**](#st-pets)         | Adds pets with feeding mechanics and a reward system.                                       |
-| [**ST-Quests**](#st-quests)     | Provides a questing system with deadlines, optional required players, item/stat requirements, and rewards. |
-| [**Stracker**](#stracker)       | Biome tracking and navigation system.                                                       |
-| [**ST-Cosmetics**](#st-cosmetics) | Adds various cosmetics with associated crafting recipes.                                    |
-| [**Vanilla Tweaks**](#vanilla-tweaks) | Hermitcraft-developed datapacks, resource packs, and crafting tweaks used on the server.    |
-| [**Voodoo-Packs**](#voodoo-packs)  | Datapacks developed by [VoodooBeard](https://www.youtube.com/user/voodoobeard). |
-
 # Stimer
 This module of the plugin adds functionality adding gameplay time restrictions and management, promoting more social play and task planning.
 
@@ -213,5 +201,31 @@ The following table details datapacks that are developed by VoodooBeard. For mor
 | Ender Beacons | A beacon squared, powered by the Void! Complete the ritual to create a new type of beacon. Place it in your Ender Chest to gain it's effects. |
 | Mendfinity | Mending-Infinity bows for EVERYONE! Throw the required ingredients on top of an anvil and hey-presto, [Mendfinity](https://imgur.com/a/HiQCvWX). You can then add more enchantments with enchanted books in an anvil. One of each item required: Bow (unenchanted), Eye of Ender, Diamond, Bottle o' Enchanting, Enchanted Book containing the Mending enchantment, Enchanted Book containing the Infinity enchantment. Enchanted books can contain other enchantments but they are lost in the process. |
 | Movable Cakes | Seriously though, who eats a whole cake in one sitting!? Pick up cakes with silk touch and place them back down to continue eating where you left off. |
+
+[⬆ Back to Top](#table-of-contents)
+
+# Spigot Plugins
+
+The following table details the plugins used to enhance the SMP experience, accompanied with their links to refer for more information.
+
+| **Plugin** | **Description**                                                                 |
+|-------------------------|---------------------------------------------------------------------------------|
+| [ChestSort](https://www.spigotmc.org/resources/chestsort-api.59773/) | ChestSort can automatically sort every chest, barrel, etc. after you have used it. Every player can enable or disable this feature if desired with the simple command /sort (or /chestsort). Players can also sort their own inventory using the command /invsort, or automatically using /invsort on|off. You can also use hotkeys (middle-click, double-click, shift-click and shift+right-click) within player inventories, chests etc. to have them sorted, if you do not wish automatic sorting.  |
+| [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/) | Players can communicate in-game with members of your Discord server and vice versa. This can be used by players who want to stay in touch with players in-game while outside of the Minecraft server. |
+| [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/) | EssentialsX is the essential plugin suite for Spigot servers, including over 130 commands and countless features for servers of any scale! |
+| [GSit](https://www.spigotmc.org/resources/gsit-modern-sit-seat-and-chair-lay-and-crawl-plugin-1-16-1-21-5.62325/) | This plugin allows players to sit, lay, bellyflop, spin & crawl on the ground. |
+| [HealthBar-Reloaded](https://www.spigotmc.org/resources/healthbar-reloaded.104616/) | This plugin adds healthbars above the heads of mobs. |
+| [ImageFrame](https://www.spigotmc.org/resources/imageframe-load-images-on-maps-item-frames-support-gifs-map-markers-survival-friendly.106031/) | Want to display information on your server in a fancy way? Or maybe you want to display a nice animated TV screen in your home base? This is the plugin that does exactly that. |
+| [Lib's Disguises](https://www.spigotmc.org/resources/libs-disguises-free.81/) | Lib's Disguises is a disguise plugin that lets you disguise any entity, as any entity. You can fully customize all these disguises, tons of command functionality and even apply special effects to disguises that would normally require a lot of hackery! |
+| [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/) | LuckPerms is a permissions plugin for Minecraft servers (Bukkit/Spigot, BungeeCord & more). It allows server admins to control what features players can use by creating groups and assigning permissions. |
+| [Multiverse-Core](https://www.spigotmc.org/resources/multiverse-core.390/) | Multiverse was created at the dawn of Bukkit multiworld support. It has since then grown into a complete world management solution including special treatment of your nether worlds with [Multiverse-NetherPortals](https://dev.bukkit.org/projects/multiverse-netherportals). |
+| [ServerListPlus](https://www.spigotmc.org/resources/serverlistplus.241/) | [ServerListPlus](https://git.io/slp) provides a simple but powerful configuration to customize the appearance of the server in the client’s server list. It can change almost all parts of the status ping and even allows you to customize it per player. |
+| [SilkSpawners](https://www.spigotmc.org/resources/silkspawners-versions-1-8-8-1-21-4.60063/) | If you use a pickaxe with the silk touch enchantment while breaking a spawner, you will receive the spawner you broke. When placing the spawner again, the spawner will spawn the mob it spawned when breaking it. |
+| [SkinsRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/) | SkinsRestorer is a plugin that restores skins for offline mode servers & networks that gives the players ability to change their skins by typing a single command.  |
+| [Skulls - The Ultimate Head Database](https://www.spigotmc.org/resources/skulls-the-ultimate-head-database.90098/) | Skulls is a collection of 45k+ custom texture Minecraft heads. It is the perfect solution for servers who need a quick and easy way to access a large variety of custom textured heads. |
+| [Slimefun4](https://github.com/Slimefun/Slimefun4) | Slimefun is a plugin which aims to turn your Spigot Server into a modpack without ever installing a single mod. It offers everything you could possibly imagine. From Backpacks to Jetpacks! Slimefun lets every player decide on their own how much they want to dive into Magic or Tech. We got everything from magical wands to nuclear reactors. We feature a magical altar, an electric power grid and even item transport systems. |
+| [TabListPing](https://www.spigotmc.org/resources/tablistping.66275/) | TabListPing shows each player's ping time in the tab player list. Unlike other plugins which use an inaccurate value from the server, TabListPing measures the ping time itself. |
+| [VeinMiner](https://www.spigotmc.org/resources/veinminer.12038/) | VeinMiner introduces a vanilla-friendly mechanic that allows players to instantly mine groups of adjacent blocks, saving nothing more than precious time. Groups of ores, large trees, vast crop fields, and more. Each tool can have its own configurable block list allowing for limitless possibilities. |
+| [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/) | This plugin allows newer client versions to connect to older server versions. |
 
 [⬆ Back to Top](#table-of-contents)
